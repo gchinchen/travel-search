@@ -1,0 +1,96 @@
+{
+  "common": {
+    "home": "ホーム",
+    "study": "留学",
+    "travel": "旅行",
+    "analytics": "分析",
+    "search": "検索",
+    "more": "更多",
+    "loading": "読み込み中...",
+    "noData": "データがありません",
+    "scraping": "データ収集中..."
+  },
+  "home": {
+    "welcome": "日本留学・旅行情報へようこそ",
+    "description": "ネット上から集めた留学・旅行情報を比較・分析できます",
+    "studyRanking": "人気留学ランキング",
+    "travelRanking": "人気旅行プラン",
+    "viewAll": "すべて見る",
+    "quickLinks": {
+      "analytics": "分析を見る",
+      "analyticsDesc": "費用・地域・時期比較",
+      "search": "検索する",
+      "searchDesc": "条件で絞り込み"
+    }
+  },
+  "study": {
+    "title": "留学情報",
+    "filters": {
+      "allRegions": "すべての地域",
+      "allDuration": "すべての期間",
+      "allBudget": "すべての予算",
+      "tokyo": "東京",
+      "osaka": "大阪",
+      "kyoto": "京都",
+      "nagoya": "名古屋",
+      "fukuoka": "福岡",
+      "under3months": "3ヶ月以内",
+      "under6months": "6ヶ月以内",
+      "under1year": "1年以内",
+      "over1year": "1年以上",
+      "under50": "50万円以下",
+      "under100": "100万円以下",
+      "under150": "150万円以下",
+      "over150": "150万円以上"
+    },
+    "pagination": {
+      "prev": "前へ",
+      "next": "次へ"
+    }
+  },
+  "travel": {
+    "title": "旅行プラン",
+    "filters": {
+      "allRegions": "すべての地域",
+      "allDays": "すべての日数",
+      "allBudget": "すべての予算",
+      "hokkaido": "北海道",
+      "tohoku": "東北",
+      "kanto": "関東",
+      "chubu": "中部",
+      "kansai": "関西",
+      "chugoku": "中国",
+      "shikoku": "四国",
+      "kyushu": "九州",
+      "day1": "1日",
+      "days2to3": "2-3日",
+      "days4to5": "4-5日",
+      "weekPlus": "1週間以上"
+    }
+  },
+  "analytics": {
+    "title": "分析",
+    "studyRanking": "留学人気の地域ランキング",
+    "travelRanking": "旅行人気の地域ランキング",
+    "tuitionCompare": "留学費用比較（平均）",
+    "budgetCompare": "旅行予算比較（平均）",
+    "noData": "データがありません"
+  },
+  "search": {
+    "title": "検索",
+    "placeholder": "キーワードを検索...",
+    "button": "検索",
+    "filters": {
+      "category": "カテゴリ",
+      "region": "地域",
+      "budget": "予算範囲",
+      "minBudget": "最小金額",
+      "maxBudget": "最大金額",
+      "study": "留学",
+      "travel": "旅行",
+      "spot": "スポット"
+    },
+    "advancedFilter": "詳細な条件で絞り込み",
+    "submitFilter": "条件で検索する"
+  }
+}

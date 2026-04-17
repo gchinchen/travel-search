@@ -1,0 +1,70 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model StudyAbroad {
+  id           String   @id @default(uuid())
+  schoolName   String
+  programName  String
+  location     String
+  duration     String
+  tuition      Int?
+  livingCost   Int?
+  language     String[]
+  requirements String[]
+  description  String?
+  sourceUrl    String   @unique
+  sourceSite   String
+  scrapedAt    DateTime @default(now())
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model TravelPlan {
+  id          String   @id @default(uuid())
+  title       String
+  region      String
+  prefecture  String
+  duration    Int
+  season      String[]
+  budget      Int?
+  highlights  String[]
+  description String?
+  sourceUrl   String   @unique
+  sourceSite  String
+  scrapedAt   DateTime @default(now())
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Spot {
+  id          String   @id @default(uuid())
+  name        String
+  prefecture  String
+  category    String
+  rating      Float?
+  reviewCount Int      @default(0)
+  description String?
+  sourceUrl   String   @unique
+  sourceSite  String
+  scrapedAt   DateTime @default(now())
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Review {
+  id          String   @id @default(uuid())
+  targetType  String
+  targetId    String
+  author      String?
+  rating      Float?
+  content     String?
+  scrapedAt   DateTime @default(now())
+  createdAt   DateTime @default(now())
+
+  @@index([targetType, targetId])
+}

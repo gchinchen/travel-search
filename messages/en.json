@@ -1,0 +1,96 @@
+{
+  "common": {
+    "home": "Home",
+    "study": "Study",
+    "travel": "Travel",
+    "analytics": "Analytics",
+    "search": "Search",
+    "more": "More",
+    "loading": "Loading...",
+    "noData": "No data available",
+    "scraping": "Collecting data..."
+  },
+  "home": {
+    "welcome": "Welcome to Japan Study & Travel Info",
+    "description": "Collect and analyze study abroad and travel information from the web",
+    "studyRanking": "Popular Study Rankings",
+    "travelRanking": "Popular Travel Plans",
+    "viewAll": "View All",
+    "quickLinks": {
+      "analytics": "View Analytics",
+      "analyticsDesc": "Cost, Region & Season Comparison",
+      "search": "Search",
+      "searchDesc": "Filter by conditions"
+    }
+  },
+  "study": {
+    "title": "Study Abroad",
+    "filters": {
+      "allRegions": "All Regions",
+      "allDuration": "All Durations",
+      "allBudget": "All Budgets",
+      "tokyo": "Tokyo",
+      "osaka": "Osaka",
+      "kyoto": "Kyoto",
+      "nagoya": "Nagoya",
+      "fukuoka": "Fukuoka",
+      "under3months": "Under 3 months",
+      "under6months": "Under 6 months",
+      "under1year": "Under 1 year",
+      "over1year": "Over 1 year",
+      "under50": "Under 500K JPY",
+      "under100": "Under 1M JPY",
+      "under150": "Under 1.5M JPY",
+      "over150": "Over 1.5M JPY"
+    },
+    "pagination": {
+      "prev": "Previous",
+      "next": "Next"
+    }
+  },
+  "travel": {
+    "title": "Travel Plans",
+    "filters": {
+      "allRegions": "All Regions",
+      "allDays": "All Days",
+      "allBudget": "All Budgets",
+      "hokkaido": "Hokkaido",
+      "tohoku": "Tohoku",
+      "kanto": "Kanto",
+      "chubu": "Chubu",
+      "kansai": "Kansai",
+      "chugoku": "Chugoku",
+      "shikoku": "Shikoku",
+      "kyushu": "Kyushu",
+      "day1": "1 day",
+      "days2to3": "2-3 days",
+      "days4to5": "4-5 days",
+      "weekPlus": "Over 1 week"
+    }
+  },
+  "analytics": {
+    "title": "Analytics",
+    "studyRanking": "Popular Study Regions",
+    "travelRanking": "Popular Travel Regions",
+    "tuitionCompare": "Tuition Comparison (Average)",
+    "budgetCompare": "Budget Comparison (Average)",
+    "noData": "No data available"
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Enter keywords to search...",
+    "button": "Search",
+    "filters": {
+      "category": "Category",
+      "region": "Region",
+      "budget": "Budget Range",
+      "minBudget": "Min Budget",
+      "maxBudget": "Max Budget",
+      "study": "Study",
+      "travel": "Travel",
+      "spot": "Spot"
+    },
+    "advancedFilter": "Advanced Filters",
+    "submitFilter": "Search with Filters"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "common": {
+    "home": "首页",
+    "study": "留学",
+    "travel": "旅行",
+    "analytics": "分析",
+    "search": "搜索",
+    "more": "更多",
+    "loading": "加载中...",
+    "noData": "暂无数据",
+    "scraping": "数据收集中..."
+  },
+  "home": {
+    "welcome": "欢迎访问日本留学旅行信息",
+    "description": "收集并分析来自网络的日本留学和旅行信息",
+    "studyRanking": "热门留学排行",
+    "travelRanking": "热门旅行行程",
+    "viewAll": "查看全部",
+    "quickLinks": {
+      "analytics": "查看分析",
+      "analyticsDesc": "费用・地区・季节对比",
+      "search": "搜索",
+      "searchDesc": "按条件筛选"
+    }
+  },
+  "study": {
+    "title": "留学信息",
+    "filters": {
+      "allRegions": "所有地区",
+      "allDuration": "所有时长",
+      "allBudget": "所有预算",
+      "tokyo": "东京",
+      "osaka": "大阪",
+      "kyoto": "京都",
+      "nagoya": "名古屋",
+      "fukuoka": "福冈",
+      "under3months": "3个月以内",
+      "under6months": "6个月以内",
+      "under1year": "1年以内",
+      "over1year": "1年以上",
+      "under50": "50万日元以下",
+      "under100": "100万日元以下",
+      "under150": "150万日元以下",
+      "over150": "150万日元以上"
+    },
+    "pagination": {
+      "prev": "上一页",
+      "next": "下一页"
+    }
+  },
+  "travel": {
+    "title": "旅行行程",
+    "filters": {
+      "allRegions": "所有地区",
+      "allDays": "所有天数",
+      "allBudget": "所有预算",
+      "hokkaido": "北海道",
+      "tohoku": "东北",
+      "kanto": "关东",
+      "chubu": "中部",
+      "kansai": "关西",
+      "chugoku": "中国",
+      "shikoku": "四国",
+      "kyushu": "九州",
+      "day1": "1天",
+      "days2to3": "2-3天",
+      "days4to5": "4-5天",
+      "weekPlus": "1周以上"
+    }
+  },
+  "analytics": {
+    "title": "分析",
+    "studyRanking": "留学热门地区排行",
+    "travelRanking": "旅行热门地区排行",
+    "tuitionCompare": "留学费用对比（平均）",
+    "budgetCompare": "旅行预算对比（平均）",
+    "noData": "暂无数据"
+  },
+  "search": {
+    "title": "搜索",
+    "placeholder": "输入关键词搜索...",
+    "button": "搜索",
+    "filters": {
+      "category": "类别",
+      "region": "地区",
+      "budget": "预算范围",
+      "minBudget": "最小金额",
+      "maxBudget": "最大金额",
+      "study": "留学",
+      "travel": "旅行",
+      "spot": "景点"
+    },
+    "advancedFilter": "详细条件筛选",
+    "submitFilter": "按条件搜索"
+  }
+}
