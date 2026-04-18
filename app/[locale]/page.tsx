@@ -1,8 +1,8 @@
 import Link from 'next/link'
-import { useTranslations } from 'next-intl'
 import { getTranslations } from 'next-intl/server'
 import prisma from '@/lib/prisma'
 import { setRequestLocale } from 'next-intl/server'
+import { studyPrograms, travelPlans } from '@/lib/data'
 
 export function generateStaticParams() {
   return [{ locale: 'ja' }, { locale: 'zh' }, { locale: 'en' }]
@@ -15,7 +15,24 @@ async function getStudyAbroadList() {
       orderBy: { createdAt: 'desc' },
     })
   } catch {
-    return []
+    return studyPrograms.slice(0, 5).map(p => ({
+      id: p.id,
+      schoolName: p.schoolName,
+      programName: p.programName,
+      location: p.location,
+      duration: p.duration,
+      tuition: p.tuition,
+      livingCost: p.livingCost,
+      language: p.language,
+      requirements: p.requirements,
+      description: p.description,
+      imageUrl: p.imageUrl,
+      sourceUrl: p.sourceUrl,
+      sourceSite: '',
+      scrapedAt: new Date(),
+      createdAt: new Date(),
+      updatedAt: new Date(),
+    }))
   }
 }
 
@@ -26,7 +43,23 @@ async function getTravelPlanList() {
       orderBy: { createdAt: 'desc' },
     })
   } catch {
-    return []
+    return travelPlans.slice(0, 5).map(p => ({
+      id: p.id,
+      title: p.title,
+      region: p.region,
+      prefecture: p.prefecture,
+      duration: p.duration,
+      season: p.season,
+      budget: p.budget,
+      highlights: p.highlights,
+      description: p.description,
+      imageUrl: p.imageUrl,
+      sourceUrl: p.sourceUrl,
+      sourceSite: '',
+      scrapedAt: new Date(),
+      createdAt: new Date(),
+      updatedAt: new Date(),
+    }))
   }
 }
 
@@ -75,16 +108,27 @@ export default async function Home({
                 className="block bg-white rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow"
               >
                 <div className="flex items-start gap-3">
-                  <span className="text-lg font-bold text-blue-600">
-                    {index + 1}
-                  </span>
-                  <div>
-                    <h3 className="font-medium text-gray-900">{item.schoolName}</h3>
-                    <p className="text-sm text-gray-600">{item.programName}</p>
-                    <p className="text-xs text-gray-500 mt-1">
-                      {item.location} · {item.duration}
-                      {item.tuition && ` · ¥${item.tuition.toLocaleString()}`}
-                    </p>
+                  {item.imageUrl && (
+                    <img 
+                      src={item.imageUrl} 
+                      alt={item.schoolName}
+                      className="w-16 h-16 object-cover rounded-lg flex-shrink-0"
+                    />
+                  )}
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-start gap-2">
+                      <span className="text-lg font-bold text-blue-600 flex-shrink-0">
+                        {index + 1}
+                      </span>
+                      <div>
+                        <h3 className="font-medium text-gray-900 truncate">{item.schoolName}</h3>
+                        <p className="text-sm text-gray-600 truncate">{item.programName}</p>
+                        <p className="text-xs text-gray-500 mt-1">
+                          {item.location} · {item.duration}
+                          {item.tuition && ` · ¥${item.tuition.toLocaleString()}`}
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </Link>
@@ -116,16 +160,27 @@ export default async function Home({
                 className="block bg-white rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow"
               >
                 <div className="flex items-start gap-3">
-                  <span className="text-lg font-bold text-green-600">
-                    {index + 1}
-                  </span>
-                  <div>
-                    <h3 className="font-medium text-gray-900">{item.title}</h3>
-                    <p className="text-sm text-gray-600">{item.prefecture}</p>
-                    <p className="text-xs text-gray-500 mt-1">
-                      {item.duration}日間
-                      {item.budget && ` · ¥${item.budget.toLocaleString()}`}
-                    </p>
+                  {item.imageUrl && (
+                    <img 
+                      src={item.imageUrl} 
+                      alt={item.title}
+                      className="w-16 h-16 object-cover rounded-lg flex-shrink-0"
+                    />
+                  )}
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-start gap-2">
+                      <span className="text-lg font-bold text-green-600 flex-shrink-0">
+                        {index + 1}
+                      </span>
+                      <div>
+                        <h3 className="font-medium text-gray-900 truncate">{item.title}</h3>
+                        <p className="text-sm text-gray-600 truncate">{item.prefecture}</p>
+                        <p className="text-xs text-gray-500 mt-1">
+                          {item.duration}日間
+                          {item.budget && ` · ¥${item.budget.toLocaleString()}`}
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </Link>

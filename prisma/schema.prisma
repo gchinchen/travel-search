@@ -17,6 +17,7 @@ model StudyAbroad {
   language     String[]
   requirements String[]
   description  String?
+  imageUrl     String?
   sourceUrl    String   @unique
   sourceSite   String
   scrapedAt    DateTime @default(now())
@@ -34,6 +35,7 @@ model TravelPlan {
   budget      Int?
   highlights  String[]
   description String?
+  imageUrl    String?
   sourceUrl   String   @unique
   sourceSite  String
   scrapedAt   DateTime @default(now())
@@ -49,6 +51,7 @@ model Spot {
   rating      Float?
   reviewCount Int      @default(0)
   description String?
+  imageUrl    String?
   sourceUrl   String   @unique
   sourceSite  String
   scrapedAt   DateTime @default(now())

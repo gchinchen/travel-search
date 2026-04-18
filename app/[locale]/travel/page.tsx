@@ -2,6 +2,7 @@ import Link from 'next/link'
 import prisma from '@/lib/prisma'
 import { setRequestLocale } from 'next-intl/server'
 import { getTranslations } from 'next-intl/server'
+import { travelPlans } from '@/lib/data'
 
 export function generateStaticParams() {
   return [{ locale: 'ja' }, { locale: 'zh' }, { locale: 'en' }]
@@ -20,7 +21,25 @@ async function getTravelPlanList(page: number = 1, limit: number = 20) {
     ])
     return { items, total, page, limit }
   } catch {
-    return { items: [], total: 0, page, limit }
+    const start = (page - 1) * limit
+    const items = travelPlans.slice(start, start + limit).map(p => ({
+      id: p.id,
+      title: p.title,
+      region: p.region,
+      prefecture: p.prefecture,
+      duration: p.duration,
+      season: p.season,
+      budget: p.budget,
+      highlights: p.highlights,
+      description: p.description,
+      imageUrl: p.imageUrl,
+      sourceUrl: p.sourceUrl,
+      sourceSite: '',
+      scrapedAt: new Date(),
+      createdAt: new Date(),
+      updatedAt: new Date(),
+    }))
+    return { items, total: travelPlans.length, page, limit }
   }
 }
 
@@ -77,15 +96,26 @@ export default async function TravelPage({
                 href={`/${locale}/travel/${item.id}`}
                 className="block bg-white rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow"
               >
-                <h3 className="font-semibold text-gray-900">{item.title}</h3>
-                <p className="text-sm text-gray-600 mt-1">{item.prefecture}</p>
-                <div className="flex flex-wrap gap-2 mt-2 text-xs text-gray-500">
-                  <span className="bg-gray-100 px-2 py-1 rounded">{item.duration}日間</span>
-                  {item.budget && (
-                    <span className="bg-green-100 text-green-700 px-2 py-1 rounded">
-                      ¥{item.budget.toLocaleString()}
-                    </span>
+                <div className="flex gap-4">
+                  {item.imageUrl && (
+                    <img 
+                      src={item.imageUrl} 
+                      alt={item.title}
+                      className="w-20 h-20 object-cover rounded-lg flex-shrink-0"
+                    />
                   )}
+                  <div className="flex-1">
+                    <h3 className="font-semibold text-gray-900">{item.title}</h3>
+                    <p className="text-sm text-gray-600 mt-1">{item.prefecture}</p>
+                    <div className="flex flex-wrap gap-2 mt-2 text-xs text-gray-500">
+                      <span className="bg-gray-100 px-2 py-1 rounded">{item.duration}日間</span>
+                      {item.budget && (
+                        <span className="bg-green-100 text-green-700 px-2 py-1 rounded">
+                          ¥{item.budget.toLocaleString()}
+                        </span>
+                      )}
+                    </div>
+                  </div>
                 </div>
               </Link>
             ))}
@@ -117,7 +147,7 @@ export default async function TravelPage({
         </>
       ) : (
         <div className="bg-white rounded-lg p-8 text-center text-gray-500">
-          <p>データがありません</p>
+          <p>{t('noData')}</p>
         </div>
       )}
     </div>

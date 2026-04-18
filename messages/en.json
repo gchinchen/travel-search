@@ -25,6 +25,8 @@
   },
   "study": {
     "title": "Study Abroad",
+    "noData": "No study abroad data available",
+    "scraping": "Collecting data...",
     "filters": {
       "allRegions": "All Regions",
       "allDuration": "All Durations",
@@ -50,6 +52,7 @@
   },
   "travel": {
     "title": "Travel Plans",
+    "noData": "No travel plans available",
     "filters": {
       "allRegions": "All Regions",
       "allDays": "All Days",
@@ -80,6 +83,8 @@
     "title": "Search",
     "placeholder": "Enter keywords to search...",
     "button": "Search",
+    "loading": "Searching...",
+    "noData": "No results found",
     "filters": {
       "category": "Category",
       "region": "Region",
@@ -88,7 +93,17 @@
       "maxBudget": "Max Budget",
       "study": "Study",
       "travel": "Travel",
-      "spot": "Spot"
+      "spot": "Spot",
+      "all": "All",
+      "allRegions": "All Regions",
+      "hokkaido": "Hokkaido",
+      "tohoku": "Tohoku",
+      "kanto": "Kanto",
+      "chubu": "Chubu",
+      "kansai": "Kansai",
+      "chugoku": "Chugoku",
+      "shikoku": "Shikoku",
+      "kyushu": "Kyushu"
     },
     "advancedFilter": "Advanced Filters",
     "submitFilter": "Search with Filters"

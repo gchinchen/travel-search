@@ -46,10 +46,13 @@
     "pagination": {
       "prev": "前へ",
       "next": "次へ"
-    }
+    },
+    "noData": "留学情報がありません",
+    "scraping": "データ収集中..."
   },
   "travel": {
     "title": "旅行プラン",
+    "noData": "旅行プランがありません",
     "filters": {
       "allRegions": "すべての地域",
       "allDays": "すべての日数",
@@ -80,6 +83,8 @@
     "title": "検索",
     "placeholder": "キーワードを検索...",
     "button": "検索",
+    "loading": "検索中...",
+    "noData": "結果が見つかりません",
     "filters": {
       "category": "カテゴリ",
       "region": "地域",
@@ -88,7 +93,17 @@
       "maxBudget": "最大金額",
       "study": "留学",
       "travel": "旅行",
-      "spot": "スポット"
+      "spot": "スポット",
+      "all": "すべて",
+      "allRegions": "すべての地域",
+      "hokkaido": "北海道",
+      "tohoku": "東北",
+      "kanto": "関東",
+      "chubu": "中部",
+      "kansai": "関西",
+      "chugoku": "中国",
+      "shikoku": "四国",
+      "kyushu": "九州"
     },
     "advancedFilter": "詳細な条件で絞り込み",
     "submitFilter": "条件で検索する"

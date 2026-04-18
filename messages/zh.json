@@ -25,6 +25,8 @@
   },
   "study": {
     "title": "留学信息",
+    "noData": "暂无留学信息",
+    "scraping": "数据收集中...",
     "filters": {
       "allRegions": "所有地区",
       "allDuration": "所有时长",
@@ -50,6 +52,7 @@
   },
   "travel": {
     "title": "旅行行程",
+    "noData": "暂无旅行行程",
     "filters": {
       "allRegions": "所有地区",
       "allDays": "所有天数",
@@ -80,6 +83,8 @@
     "title": "搜索",
     "placeholder": "输入关键词搜索...",
     "button": "搜索",
+    "loading": "搜索中...",
+    "noData": "未找到结果",
     "filters": {
       "category": "类别",
       "region": "地区",
@@ -88,7 +93,17 @@
       "maxBudget": "最大金额",
       "study": "留学",
       "travel": "旅行",
-      "spot": "景点"
+      "spot": "景点",
+      "all": "全部",
+      "allRegions": "所有地区",
+      "hokkaido": "北海道",
+      "tohoku": "东北",
+      "kanto": "关东",
+      "chubu": "中部",
+      "kansai": "关西",
+      "chugoku": "中国",
+      "shikoku": "四国",
+      "kyushu": "九州"
     },
     "advancedFilter": "详细条件筛选",
     "submitFilter": "按条件搜索"
